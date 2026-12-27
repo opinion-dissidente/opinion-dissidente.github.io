@@ -2,7 +2,7 @@
 
 nom = "L’opinion dissidente"
 adresse = "https://opinion-dissidente.github.io"
-description = "Droit, politique, littérature, art et cinéma. Un article par semaine, un journal quand il est prêt."
+description = "Droit, politique, littérature, art et cinéma. Un article par semaine."
 
 # Obligatoires : sans elles, le site ne se construit pas.
 signature = "L’État de droit"
