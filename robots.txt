@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /_sources/
+Sitemap: https://opinion-dissidente.github.io/sitemap.xml

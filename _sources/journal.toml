@@ -1,0 +1,23 @@
+# Réglages du site. Après une modification : python3 _sources/construire.py
+
+nom = "L’opinion dissidente"
+adresse = "https://opinion-dissidente.github.io"
+description = "Droit, politique, littérature, art et cinéma. Un article par semaine, un journal quand il est prêt."
+
+# Obligatoires : sans elles, le site ne se construit pas.
+signature = "L’État de droit"
+email = "opinion-dissidente@protonmail.ch"
+
+# Facultative : tant qu'elle est vide, la page À propos n'a pas de partie « Qui écrit ».
+presentation = ""
+
+# Date affichée au bas des mentions légales.
+mentions_mises_a_jour = "2026-12-27"
+
+# Un bloc par journal en PDF. « fichier » est à placer dans le dossier journaux/, « une » dans _sources/images/.
+# [[journaux]]
+# titre = "Numéro zéro"
+# mois = "2026-12"
+# fichier = "numero-zero.pdf"
+# une = "numero-zero.jpg"
+# articles = ["titre-d-un-article", "titre-d-un-autre"]
