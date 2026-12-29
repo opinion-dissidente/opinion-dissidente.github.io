@@ -1,15 +1,13 @@
 # Réglages du site. Après une modification : python3 _sources/construire.py
 
 nom = "L’opinion dissidente"
+sous_titre = "Une opinion libre et démocratique"
 adresse = "https://opinion-dissidente.github.io"
 description = "Droit, politique, littérature, art et cinéma. Un article par semaine."
 
 # Obligatoires : sans elles, le site ne se construit pas.
 signature = "L’État de droit"
 email = "opinion-dissidente@protonmail.ch"
-
-# Facultative : tant qu'elle est vide, la page À propos n'a pas de partie « Qui écrit ».
-presentation = ""
 
 # Date affichée au bas des mentions légales.
 mentions_mises_a_jour = "2026-12-27"

@@ -7,7 +7,8 @@ Adresse : https://opinion-dissidente.github.io
 
 - `_sources/articles/` : un fichier par article.
 - `_sources/images/` : les images d’origine.
-- `_sources/journal.toml` : signature, adresse e-mail, présentation, liste des journaux en PDF.
+- `_sources/journal.toml` : sous-titre, signature, adresse e-mail, liste des journaux en PDF.
+- `_sources/a-propos.md` : le texte de la page À propos.
 - `_sources/statique/` : l’apparence du site et ses polices.
 - `journaux/` : les PDF à télécharger.
 

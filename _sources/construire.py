@@ -212,7 +212,7 @@ class Site:
         aussi = [a for a in self.articles if a["id"] not in pris][:3]
         rubs = "".join(self.lien(n, t) for n, t in RUBRIQUES.items())
         o = [f'<header class="cadre une-tete"><div class="une-haut"><span data-aujourdhui></span>{self.bouton_menu("")}</div>'
-             f'<h1 class="une-nom">L’OPINION DISSIDENTE</h1><nav class="une-rubs" aria-label="Rubriques">{rubs}</nav></header><main class="accueil">']
+             f'<h1 class="une-nom">L’OPINION DISSIDENTE</h1><p class="une-sous-titre">{self.reglages["sous_titre"]}</p><nav class="une-rubs" aria-label="Rubriques">{rubs}</nav></header><main class="accueil">']
         if not self.articles:
             o.append('<p class="vide">Le premier article paraîtra bientôt.</p>')
         if serieux:
@@ -391,17 +391,8 @@ class Site:
     def pages_menu(self):
         p = lambda *x: "".join(f"<p>{t}</p>" for t in x)
         ext = lambda t, u: f'<a class="lien" target="_blank" rel="noopener" href="{u}">{t}</a>'
-        contact = self.lien("contact", "page Contact", "lien")
-        papier = self.lien("journaux", "un journal de quatre pages", "lien") if self.journaux else "un journal de quatre pages"
-        self.page_simple("a-propos", "À propos", "Un journal personnel sur le droit, la politique, la littérature, l’art et le cinéma.",
-            "<h2>Pourquoi ce nom</h2>" + p(
-                "Dans certaines cours, un juge en désaccord avec la décision peut écrire pourquoi. Ce texte s’appelle une opinion dissidente. Il ne change pas le résultat, mais il oblige à donner ses raisons.",
-                "C’est la règle de ce journal : on peut y être en désaccord avec tout le monde, à condition d’argumenter.")
-            + ("<h2>Qui écrit</h2>" + p(self.champ("presentation", "Deux ou trois phrases sur toi : ce que tu étudies ou fais, ce qui t’a donné envie d’écrire.")) if self.apercu or self.reglages["presentation"] else "")
-            + "<h2>Comment il paraît</h2>" + p(
-                f"Un article paraît chaque semaine sur le site. Quand il y en a assez, ils sont réunis dans {papier}, à lire à l’écran ou à imprimer.",
-                "Le journal est gratuit. Il n’affiche pas de publicité et ne suit pas ses lecteurs.")
-            + "<h2>Réagir</h2>" + p(f"Il n’y a pas de commentaires sous les articles. Pour réagir, passez par la {contact}."))
+        texte = (SOURCES / "a-propos.md").read_text(encoding="utf-8")
+        self.page_simple("a-propos", "À propos", "", markdown.markdown(texte).replace(self.reglages["email"], self.email()))
         self.page_simple("contact", "Contact", "Une erreur à signaler, une question, une proposition : écrivez.",
             f'<p class="adresse">{self.email()}</p>' + p(f"Votre message et votre adresse servent seulement à vous répondre. Le détail est dans les {self.lien('mentions-legales', 'mentions légales', 'lien')}."))
         self.page_simple("mentions-legales", "Mentions légales", "",
