@@ -35,6 +35,11 @@ def lire_article(chemin):
             raise SystemExit(f"{chemin.name} : le champ « {champ} » manque.")
     if a["rubrique"] not in RUBRIQUES:
         raise SystemExit(f"{chemin.name} : rubrique inconnue, « {a['rubrique']} ».")
+    if a.get("image"):
+        for champ in ("credit", "source"):
+            if not a.get(champ):
+                raise SystemExit(f"{chemin.name} : l'image n'a pas de « {champ} ».")
+        a["credit"] += f" Source : {a['source']}."
     a["id"] = chemin.stem
     a["jour"] = date.fromisoformat(a["date"])
     a["exemple"] = a.get("exemple") == "oui"
@@ -403,8 +408,7 @@ class Site:
             + "<h2>Hébergeur</h2>" + p("GitHub, Inc.<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>+1 877 448 4820")
             + "<h2>Droit de réponse</h2>" + p("Toute personne nommée ou désignée sur ce site peut demander la publication d’une réponse, gratuitement, dans les trois mois qui suivent la mise en ligne du texte. L’éditeur étant anonyme, la demande est adressée à l’hébergeur, qui la transmet sans délai.")
             + "<h2>Textes et images</h2>" + p(
-                "Les articles appartiennent à leurs auteurs. Vous pouvez en citer de courts extraits en indiquant l’auteur, le titre et le lien. Pour toute autre reprise, demandez l’autorisation.",
-                "Les images viennent de Smithsonian Open Access et sont dans le domaine public (CC0). Leur légende figure dans chaque article.")
+                "Les articles appartiennent à leurs auteurs. Vous pouvez en citer de courts extraits en indiquant l’auteur, le titre et le lien. Pour toute autre reprise, demandez l’autorisation.")
             + "<h2>Données personnelles</h2>" + p(
                 f"Si vous écrivez au journal, l’éditeur reçoit votre adresse e-mail et votre message. Ils servent à vous répondre, ce qui est son intérêt légitime, et sont effacés au plus tard un an après le dernier échange.",
                 f"Quand vous visitez le site, l’hébergeur enregistre votre adresse IP pour des raisons de sécurité, y compris aux États-Unis. L’éditeur n’y a pas accès. Le détail est dans {ext('la déclaration de confidentialité de GitHub', 'https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement')}.",

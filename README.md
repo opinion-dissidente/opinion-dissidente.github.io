@@ -45,7 +45,7 @@ Ce dépôt est public : un brouillon déposé ici est visible de tous.
 
 | Champ | Rôle |
 | --- | --- |
-| `image`, `alt`, `credit` | fichier de `_sources/images/`, description, légende |
+| `image`, `alt`, `credit`, `source` | fichier de `_sources/images/`, description, légende, provenance et licence ; `credit` et `source` sont obligatoires dès qu’il y a une image |
 | `presentation` | littérature, art et cinéma : `photo` (texte sur l’image) ou `gravure` (dessin sur fond de couleur) |
 | `fond` | couleur derrière une gravure : `bleu-pale`, `bleu` ou `papier` |
 | `cadrage` | partie de la photo à garder, par exemple `50% 30%` |
@@ -59,4 +59,4 @@ Dans le texte, une ligne qui commence par `>>> ` met une phrase en avant.
 
 ## Licences
 
-Images : Smithsonian Open Access (CC0). Polices : SIL Open Font License, textes joints dans `_sources/statique/polices/`.
+Images : la source et la licence de chacune sont indiquées sous l’image. Polices : SIL Open Font License, textes joints dans `_sources/statique/polices/`.
