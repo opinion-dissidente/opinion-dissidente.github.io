@@ -10,7 +10,7 @@ signature = "L’État de droit"
 email = "opinion-dissidente@protonmail.ch"
 
 # Date affichée au bas des mentions légales.
-mentions_mises_a_jour = "2026-12-27"
+mentions_mises_a_jour = "2026-12-29"
 
 # Illustration du menu, dans _sources/images/. « cadrage » : partie de l'image à garder.
 [menu_image]

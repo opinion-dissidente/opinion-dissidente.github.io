@@ -23,7 +23,6 @@ SOBRES = ("droit", "politique")
 FONDS = {"bleu-pale": "#d5dcfb", "bleu": "#2b4be0", "papier": "#fbfbf8", "noir": "#111111"}
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 LARGEURS = (800, 1800)
-LCEN = "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614/2024-05-23"
 
 
 # ---------- Lecture des sources
@@ -399,7 +398,7 @@ class Site:
             f'<p class="adresse">{self.email()}</p>' + p(f"Votre message et votre adresse servent seulement à vous répondre. Le détail est dans les {self.lien('mentions-legales', 'mentions légales', 'lien')}."))
         self.page_simple("mentions-legales", "Mentions légales", "",
             "<h2>Éditeur</h2>" + p(
-                f"Ce site est édité à titre non professionnel par une personne physique, sous la signature {self.champ('signature', 'pseudonyme')}. Elle a choisi de rester anonyme, comme le permet {ext('l’article 1-1, II, de la loi du 21 juin 2004', LCEN)} pour la confiance dans l’économie numérique : seules les coordonnées de l’hébergeur sont publiées.",
+                "Ce site est édité à titre non professionnel.",
                 f"Pour écrire au journal : {self.email()}.")
             + "<h2>Hébergeur</h2>" + p("GitHub, Inc.<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>+1 877 448 4820")
             + "<h2>Droit de réponse</h2>" + p("Toute personne nommée ou désignée sur ce site peut demander la publication d’une réponse, gratuitement, dans les trois mois qui suivent la mise en ligne du texte. L’éditeur étant anonyme, la demande est adressée à l’hébergeur, qui la transmet sans délai.")
