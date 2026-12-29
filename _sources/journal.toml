@@ -12,6 +12,13 @@ email = "opinion-dissidente@protonmail.ch"
 # Date affichée au bas des mentions légales.
 mentions_mises_a_jour = "2026-12-27"
 
+# Illustration du menu, dans _sources/images/. « cadrage » : partie de l'image à garder.
+[menu_image]
+fichier = "justice-menu.jpg"
+alt = "Dessin : la Justice assise, une balance à deux plateaux au-dessus des épaules"
+credit = "Kenyon Cox, *Justice*, fusain, 1912."
+cadrage = "50% 40%"
+
 # Un bloc par journal en PDF. « fichier » est à placer dans le dossier journaux/, « une » dans _sources/images/.
 # [[journaux]]
 # titre = "Numéro zéro"

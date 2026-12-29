@@ -9,7 +9,10 @@ if (jour) {
 const menu = document.querySelector('.menu');
 if (menu) {
   const bouton = menu.querySelector('button');
-  const ouvrir = (oui) => bouton.setAttribute('aria-expanded', oui);
+  const ouvrir = (oui) => {
+    bouton.setAttribute('aria-expanded', oui);
+    bouton.querySelector('span').textContent = oui ? 'Fermer' : 'Menu';
+  };
   bouton.addEventListener('click', () => ouvrir(bouton.getAttribute('aria-expanded') !== 'true'));
   document.addEventListener('click', (e) => { if (!menu.contains(e.target)) ouvrir(false); });
   menu.addEventListener('focusout', (e) => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) ouvrir(false); });

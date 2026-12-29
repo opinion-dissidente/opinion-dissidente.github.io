@@ -139,9 +139,12 @@ class Site:
 
     def bouton_menu(self, actif):
         liens = "".join(f'<a href="{self.base}{n}.html"{self.courant(n, actif)}>{t}</a>' for n, t in self.menu)
-        return ('<div class="menu"><button type="button" aria-expanded="false" aria-controls="menu">Menu<svg width="11" height="7" viewBox="0 0 11 7" aria-hidden="true">'
+        im = self.reglages["menu_image"]
+        illustration = (f'<figure>{self.image(im["fichier"], im["alt"], "(max-width:600px) 100vw, 560px", f"object-position:{im["cadrage"]}")}'
+                        f'<figcaption>{en_ligne(im["credit"])}</figcaption></figure>')
+        return ('<div class="menu"><button type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><svg width="11" height="7" viewBox="0 0 11 7" aria-hidden="true">'
                 '<path d="M1 1l4.5 4.5L10 1" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>'
-                f'<nav id="menu" tabindex="-1" aria-label="Menu">{liens}</nav></div>')
+                f'<nav id="menu" tabindex="-1" aria-label="Menu"><div class="menu-liens">{liens}</div>{illustration}</nav></div>')
 
     @staticmethod
     def courant(n, actif):
