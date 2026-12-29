@@ -2,8 +2,8 @@
 
 Ce journal a pour but de s'émanciper des sentiers battus et d’apporter une vision du monde politico-juridique et culturel nouvelle et personnelle.
 
-La ligne éditoriale est celle d’un fervent défenseur de l’état de Droit, de l’égalité et du respect de toutes et tous.
+La ligne éditoriale est celle d’un fervent défenseur de l’État de droit, de l’égalité et du respect de toutes et tous.
 
 Chaque article sera le résultat d’un effort conscient de vouloir apporter un avis argumenté et dont la pertinence est factuellement démontrable.
 
-Le débat démocratique reste cependant la pierre angulaire de ce journal. Pour toute personne qui souhaiterait partager une opinion dissidente à la nôtre, contactez nous afin d'être potentiellement publiés sur notre site, à l’adresse suivante: opinion-dissidente@protonmail.ch
+Le débat démocratique reste cependant la pierre angulaire de ce journal. Pour toute personne qui souhaiterait partager une opinion différente de la nôtre, contactez-nous afin d'être éventuellement publié sur notre site, à l’adresse suivante: opinion-dissidente@protonmail.ch
