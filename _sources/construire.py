@@ -154,7 +154,7 @@ class Site:
 
     def pied(self):
         liens = "".join(self.lien(n, t) for n, t in self.menu)
-        return (f'<footer class="pied"><div class="cadre"><div class="pied-haut"><div class="pied-nom"><div class="nom">L’OPINION DISSIDENTE</div><p>{self.reglages["description"]}</p></div>'
+        return (f'<footer class="pied"><div class="cadre"><div class="pied-haut"><div class="pied-nom"><div class="nom">L’OPINION DISSIDENTE</div><p>{self.reglages["sous_titre"]}</p></div>'
                 f'<nav aria-label="Bas de page">{liens}</nav></div>'
                 '<p class="pied-bas">Images du domaine public, Smithsonian Open Access (CC0).</p></div></footer>')
 
@@ -212,7 +212,7 @@ class Site:
         aussi = [a for a in self.articles if a["id"] not in pris][:3]
         rubs = "".join(self.lien(n, t) for n, t in RUBRIQUES.items())
         o = [f'<header class="cadre une-tete"><div class="une-haut"><span data-aujourdhui></span>{self.bouton_menu("")}</div>'
-             f'<h1 class="une-nom">L’OPINION DISSIDENTE</h1><p class="une-sous-titre">{self.reglages["sous_titre"]}</p><nav class="une-rubs" aria-label="Rubriques">{rubs}</nav></header><main class="accueil">']
+             f'<h1 class="une-nom">L’OPINION DISSIDENTE</h1><nav class="une-rubs" aria-label="Rubriques">{rubs}</nav></header><main class="accueil">']
         if not self.articles:
             o.append('<p class="vide">Le premier article paraîtra bientôt.</p>')
         if serieux:
