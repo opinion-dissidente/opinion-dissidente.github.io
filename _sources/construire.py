@@ -399,7 +399,7 @@ class Site:
         ext = lambda t, u: f'<a class="lien" target="_blank" rel="noopener" href="{u}">{t}</a>'
         texte = (SOURCES / "a-propos.md").read_text(encoding="utf-8")
         self.page_simple("a-propos", "À propos", "", markdown.markdown(texte).replace(self.reglages["email"], self.email()))
-        self.page_simple("contact", "Contact", "Une erreur à signaler, une question, une proposition :",
+        self.page_simple("contact", "Contact", "Une erreur à signaler, une question, une proposition:",
             f'<p class="adresse">{self.email()}</p>' + p(f"Votre message et votre adresse servent seulement à vous répondre. Le détail est dans les {self.lien('mentions-legales', 'mentions légales', 'lien')}."))
         self.page_simple("mentions-legales", "Mentions légales", "",
             "<h2>Éditeur</h2>" + p(
