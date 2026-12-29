@@ -17,7 +17,7 @@ mentions_mises_a_jour = "2026-12-27"
 fichier = "justice-menu.jpg"
 alt = "Dessin : la Justice assise, une balance à deux plateaux au-dessus des épaules"
 credit = "Kenyon Cox, *Justice*, fusain, 1912."
-cadrage = "50% 40%"
+cadrage = "50% 20%"
 
 # Un bloc par journal en PDF. « fichier » est à placer dans le dossier journaux/, « une » dans _sources/images/.
 # [[journaux]]
