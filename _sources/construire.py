@@ -158,8 +158,7 @@ class Site:
     def pied(self):
         liens = "".join(self.lien(n, t) for n, t in self.menu)
         return (f'<footer class="pied"><div class="cadre"><div class="pied-haut"><div class="pied-nom"><div class="nom">L’OPINION DISSIDENTE</div><p>{self.reglages["sous_titre"]}</p></div>'
-                f'<nav aria-label="Bas de page">{liens}</nav></div>'
-                '<p class="pied-bas">Images du domaine public, Smithsonian Open Access (CC0).</p></div></footer>')
+                f'<nav aria-label="Bas de page">{liens}</nav></div></div></footer>')
 
     def ecrire(self, chemin, titre, corps, classe="clair", description="", partage="journal", type_="website"):
         r = self.reglages

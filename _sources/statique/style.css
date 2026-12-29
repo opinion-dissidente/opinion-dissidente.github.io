@@ -70,7 +70,6 @@ main{flex:1 0 auto}
 .pied-nom p{font-style:italic;font-size:17px;line-height:1.5;margin-top:12px;color:#dcdcd6}
 .pied nav{flex:0 1 190px;font:15px var(--legende);margin-top:-10px}
 .pied nav a{display:flex;align-items:center;min-height:44px}
-.pied-bas{font:14px/1.55 var(--legende);color:var(--gris-clair);margin-top:40px;border-top:1px solid #3a3a37;padding-top:20px}
 
 /* ---------- Accueil */
 .une-haut{display:flex;gap:24px;justify-content:space-between;align-items:center;font:14px var(--legende);color:var(--gris);padding:4px 0}
